@@ -4,8 +4,8 @@ Aplikasi mobile pembelajaran dasar Jaringan Komputer berbasis Android yang mengg
 
 Dikembangkan oleh Kelompok 9 (Pendidikan Ilmu Komputer A 2024) — Universitas Pendidikan Indonesia, sebagai Tugas Besar Mata Kuliah IK300 Mobile Programming.
 
-Fitur Utama (v1.0.0)
-Daftar & Masuk Akun: Pendaftaran dan masuk menggunakan email dan kata sandi melalui backend, serta pengelolaan profil pengguna.
+Fitur Utama (v1.0.0)/n
+- Daftar & Masuk Akun: Pendaftaran dan masuk menggunakan email dan kata sandi melalui backend, serta pengelolaan profil pengguna.
 Dashboard & Network Map: Ringkasan progres belajar, XP, daily streak, rekomendasi hari ini, serta jalur 6 level pembelajaran bertahap.
 Personalized Microlearning: Modul materi singkat berdurasi 3–5 menit dengan teks, ilustrasi, dan diagram.
 Interactive Flashcards: Kartu bolak-balik dengan penanda Paham / Belum Paham untuk penjadwalan sesi review.
